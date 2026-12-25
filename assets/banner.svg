@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#123a5c"/>
+  </linearGradient></defs>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <g stroke="#c8d2e1" stroke-width="7" stroke-linecap="round">
+    <line x1="880" y1="120" x2="790" y2="205"/><line x1="880" y1="120" x2="975" y2="200"/>
+    <line x1="1040" y1="80" x2="1105" y2="150"/>
+  </g>
+  <circle cx="880" cy="112" r="42" fill="#e03131"/>
+  <circle cx="782" cy="212" r="27" fill="#ffffff"/>
+  <circle cx="983" cy="207" r="27" fill="#ffffff"/>
+  <circle cx="1032" cy="72" r="24" fill="#3b3b3b"/>
+  <circle cx="1112" cy="158" r="24" fill="#3b3b3b"/>
+  <text x="880" y="124" font-family="sans-serif" font-size="34" font-weight="bold" fill="#fff" text-anchor="middle">O</text>
+  <text x="70" y="135" font-family="sans-serif" font-size="84" font-weight="bold" fill="#ffffff">Anu3D</text>
+  <text x="74" y="195" font-family="sans-serif" font-size="34" fill="#7dd3fc">Interactive 3D Molecule Viewer · Hindi + English</text>
+  <text x="74" y="242" font-family="sans-serif" font-size="24" fill="#9fb3cc">Free &amp; open source · No dependencies · Drag, zoom, explore</text>
+</svg>
