@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;background:#0b1220;color:#e8eef7}
+header{display:flex;align-items:center;gap:14px;padding:14px 20px;background:#101a2e;border-bottom:1px solid #22314f}
+header h1{margin:0;font-size:26px}header h1 span{color:#7dd3fc}
+header p{margin:2px 0 0;color:#9fb3cc;font-size:14px}
+header button{margin-left:auto}
+main{display:grid;grid-template-columns:250px 1fr 320px;gap:16px;padding:16px;max-width:1440px;margin:0 auto}
+.panel{background:#101a2e;border:1px solid #22314f;border-radius:14px;padding:16px}
+.panel h2{margin-top:0;font-size:18px}
+#search{width:100%;padding:10px 12px;border-radius:9px;border:1px solid #2c4066;background:#0b1220;color:#e8eef7;margin-bottom:12px}
+#molList{display:flex;flex-direction:column;gap:8px}
+.mol-btn{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;padding:10px 12px;border-radius:10px;border:1px solid #2c4066;background:#0e1729;color:#e8eef7;cursor:pointer;font-size:15px}
+.mol-btn:hover{border-color:#38bdf8}.mol-btn.active{background:#123a5c;border-color:#38bdf8}
+.mol-btn span{color:#9fb3cc;font-size:13px;text-align:right}
+#canvas{width:100%;height:auto;display:block;background:radial-gradient(circle at 50% 42%,#16263f 0%,#0b1220 72%);border-radius:12px;touch-action:none;cursor:grab}
+#canvas:active{cursor:grabbing}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button{padding:8px 14px;border-radius:999px;border:1px solid #2c4066;background:#123a5c;color:#e8eef7;cursor:pointer;font-size:14px}
+button:hover{border-color:#38bdf8}button.off{opacity:.45}
+.hint{color:#9fb3cc;font-size:13px;text-align:center}
+.atom-info{min-height:22px;text-align:center;font-weight:600;color:#ffd43b}
+.formula{font-size:34px;font-weight:800;color:#7dd3fc;margin:4px 0 12px}
+dl{display:grid;grid-template-columns:110px 1fr;gap:8px 12px;font-size:14px}
+dt{color:#9fb3cc;font-weight:600}dd{margin:0;line-height:1.5}
+.chip{display:inline-flex;align-items:center;gap:6px;margin:4px 6px 0 0;padding:4px 10px;border:1px solid #2c4066;border-radius:999px;font-size:13px}
+.chip i{width:12px;height:12px;border-radius:50%;display:inline-block;border:1px solid rgba(255,255,255,.5)}
+.error{color:#fda4af;font-size:14px;line-height:1.6}
+footer{text-align:center;color:#7c8fae;font-size:13px;padding:8px 16px 24px}
+@media(max-width:980px){main{grid-template-columns:1fr}#molList{flex-direction:row;flex-wrap:wrap}.mol-btn{flex:1 1 150px}}

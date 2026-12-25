@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anu3D — 3D Molecule Viewer | अणु 3D</title>
+<meta name="description" content="Free open-source interactive 3D molecule viewer in Hindi and English. Drag to rotate molecules like water, methane, glucose and benzene.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <img src="assets/logo.svg" alt="Anu3D logo" width="44" height="44">
+  <div>
+    <h1>Anu3D <span>अणु 3D</span></h1>
+    <p>Interactive 3D molecule viewer · इंटरैक्टिव 3D अणु दर्शक</p>
+  </div>
+  <button id="langToggle" type="button">English</button>
+</header>
+
+<main>
+  <section class="panel" id="libraryPanel">
+    <h2 data-hi="अणु चुनें" data-en="Choose a molecule">अणु चुनें</h2>
+    <input id="search" type="search" placeholder="Search / खोजें — water, पानी, CH₄…">
+    <div id="molList"></div>
+  </section>
+
+  <section class="panel" id="viewerPanel">
+    <canvas id="canvas" width="720" height="560" aria-label="3D molecule canvas"></canvas>
+    <div class="controls">
+      <button id="autoRotate" type="button" aria-pressed="true">⟳ Auto-rotate</button>
+      <button id="toggleLabels" type="button" aria-pressed="true">🏷 Labels</button>
+      <button id="toggleBonds" type="button" aria-pressed="true">— Bonds</button>
+      <button id="resetView" type="button">⌂ Reset</button>
+    </div>
+    <p class="hint" data-hi="खींचकर घुमाएँ · स्क्रॉल/पिंच से ज़ूम · परमाणु पर क्लिक करें" data-en="Drag to rotate · scroll/pinch to zoom · click an atom">खींचकर घुमाएँ · स्क्रॉल/पिंच से ज़ूम · परमाणु पर क्लिक करें</p>
+    <div id="atomInfo" class="atom-info"></div>
+  </section>
+
+  <section class="panel" id="infoPanel">
+    <h2 id="molName">—</h2>
+    <p class="formula" id="molFormula">—</p>
+    <dl>
+      <dt data-hi="मोलर द्रव्यमान" data-en="Molar mass">मोलर द्रव्यमान</dt><dd id="molMass">—</dd>
+      <dt data-hi="परमाणु" data-en="Atoms">परमाणु</dt><dd id="molAtoms">—</dd>
+      <dt data-hi="तथ्य" data-en="Facts">तथ्य</dt><dd id="molFacts">—</dd>
+      <dt data-hi="उपयोग" data-en="Uses">उपयोग</dt><dd id="molUses">—</dd>
+      <dt data-hi="ज्यामिति" data-en="Geometry">ज्यामिति</dt><dd id="molGeometry">—</dd>
+    </dl>
+    <div id="legend"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Anu3D v0.1.0 · MIT License · Made by Bhavishya Rajput · Ball-and-stick model — atom sizes are schematic, not to scale.</p>
+</footer>
+
+<script src="src/anu3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

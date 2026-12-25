@@ -1,0 +1,1 @@
+{"author":"Bhavishya Rajput","description":"Free open-source interactive 3D molecule viewer — Hindi + English, no dependencies","keywords":["chemistry","3d","molecule","education","hindi","science"],"license":"MIT","main":"src/anu3d.js","name":"anu3d","scripts":{"serve":"python3 -m http.server 8000","test":"node --test"},"version":"0.1.0"}
